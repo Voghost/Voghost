@@ -1,5 +1,7 @@
 # Hi, I'm voghost
 
+<!-- Profile README for GitHub user configuration repository. -->
+
 I build desktop tools, developer utilities, and small systems that make daily engineering work feel smoother.
 
 Currently I spend most of my energy on **JLShell**, a Java desktop terminal client focused on SSH, SFTP, plugin APIs, and a cleaner cross-platform experience.
